@@ -2,6 +2,6 @@
 [[http://perl.org][http://python.org]]
 =for i in range(10):=
 
-#. ;ena
-#. δύο
-#. τρία
+1. ένα
+1. δύο
+1. τρία
